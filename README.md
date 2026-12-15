@@ -6,8 +6,8 @@
 
 Design and analysis of a regulated DC supply and a voltage-divider-biased common-emitter amplifier. This repository preserves the surviving course-project results and breadboard photograph, and extends them with a reproducible, retrospective circuit reconstruction and load-regulation study.
 
-<p align="center"><img src="images/hardware/breadboard-prototype.jpg" width="600" alt="Original COE 213 breadboard prototype on the laboratory trainer"></p>
-<p align="center"><em>Original team prototype, recovered from the submitted project report (p. 2; reduced-resolution preview).</em></p>
+![Original COE 213 breadboard prototype on the laboratory trainer](images/hardware/breadboard-prototype.jpg)
+*Original team prototype on the laboratory trainer.*
 
 ## Overview
 
