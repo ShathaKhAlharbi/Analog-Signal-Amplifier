@@ -1,0 +1,18 @@
+Reference,Component,Historical evidence,Proposed reconstruction,Quantity proposed,Notes
+VAC,Isolated AC source,Unverified,12 V RMS 50-60 Hz,1,Use low-voltage isolated lab source only
+D1-D4,Rectifier diode,Unverified,1N4007,4,Check surge and reverse voltage ratings
+CF,Reservoir capacitor,Capacitors visible,2200 uF 25 V,1,Observe polarity
+RS,Series resistor,Unverified,120 ohm 2 W,1,Preliminary power margin
+DZ,Zener diode,Unverified,1N4740A 10 V 1 W candidate,1,Check tolerance and knee current
+RL_DC,DC load,Value unknown,470 ohm 0.5 W or higher,1,Proposed nominal load only
+Q1,NPN BJT,Exact model unknown,2N3904 candidate,1,Verify actual pinout and ratings
+R1,Bias resistor,Value unknown,31.6 kohm,1,Selected to match archived bias
+R2,Bias resistor,Value unknown,10 kohm,1,Proposed
+RC,Collector resistor,About 2.2 kohm inferred,2.2 kohm,1,Derived from reported gain and assumed rail
+RE,Emitter resistor,1 kohm inferred,1 kohm,1,Derived from VE and IE
+CIN-COUT,Coupling capacitors,Values unknown,15 uF 25 V,2,Observe polarity with actual DC bias
+CE,Emitter bypass capacitor,Value unknown,100 uF 16 V,1,Observe polarity
+RL_AC,AC output test load,Unknown,10 kohm example,1,Optional; not the DC rail load
+,Breadboard,Visible,Solderless,1,Low voltage only
+,Jumper wires,Visible,Assorted,,
+,Lab electronics trainer,Visible,Current-limited isolated equipment,1,Exact model unknown

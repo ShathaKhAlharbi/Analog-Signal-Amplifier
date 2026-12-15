@@ -1,0 +1,10 @@
+parameter,value,unit,qualifier,source
+VB,2.33,V,reported,COE 213 report p.2
+VE,1.63,V,reported,COE 213 report p.2
+VC,6.41,V,reported,COE 213 report p.2
+IE,1.63,mA,reported,COE 213 report p.2
+beta,150,dimensionless,reported,COE 213 report p.2
+re,15.34,ohm,reported,COE 213 report p.2
+Av,-143.4,V/V,reported,COE 213 report p.2
+Zin,1.75,kohm,approximate,COE 213 report p.2
+Zout,2.2,kohm,approximate,COE 213 report p.2

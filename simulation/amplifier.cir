@@ -1,0 +1,18 @@
+* Retrospective CE amplifier candidate; not original circuit
+VCC vcc 0 DC 10
+VS src 0 DC 0 AC 1 SIN(0 0.005 1k)
+CIN src b 15u
+R1 vcc b 31.6k
+R2 b 0 10k
+RC vcc c 2.2k
+RE e 0 1k
+CE e 0 100u
+Q1 c b e QGEN
+COUT c out 15u
+RL out 0 10k
+* Generic NPN model; not a manufacturer model
+.model QGEN NPN(IS=1e-14 BF=150 VAF=100)
+.op
+.ac dec 50 1 1Meg
+.tran 2u 10m
+.end

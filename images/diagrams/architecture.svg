@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="270" viewBox="0 0 1060 270">
+<rect width="1060" height="270" rx="16" fill="#F8FAFC"/>
+<g font-family="Arial, sans-serif">
+<text x="28" y="40" font-size="25" fill="#183449" font-weight="bold">System architecture</text>
+<text x="28" y="64" font-size="13" fill="#52677A">Retrospective functional model • exact historical wiring not available</text>
+<rect x="28" y="97" width="184" height="83" rx="10" fill="white" stroke="#B9CCD5" stroke-width="1.5"/><text x="120" y="126" font-size="17" fill="#087E8B" text-anchor="middle" font-weight="bold">AC input</text><text x="120" y="150" font-size="12" fill="#52677A" text-anchor="middle">Isolated 12 V RMS</text><path d="M212 139 H228 M222 134 L228 139 L222 144" stroke="#087E8B" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="232" y="97" width="184" height="83" rx="10" fill="white" stroke="#B9CCD5" stroke-width="1.5"/><text x="324" y="126" font-size="17" fill="#087E8B" text-anchor="middle" font-weight="bold">Rectification</text><text x="324" y="150" font-size="12" fill="#52677A" text-anchor="middle">Full-wave bridge</text><path d="M416 139 H432 M426 134 L432 139 L426 144" stroke="#087E8B" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="436" y="97" width="184" height="83" rx="10" fill="white" stroke="#B9CCD5" stroke-width="1.5"/><text x="528" y="126" font-size="17" fill="#087E8B" text-anchor="middle" font-weight="bold">Filtering</text><text x="528" y="150" font-size="12" fill="#52677A" text-anchor="middle">Reservoir capacitor</text><path d="M620 139 H636 M630 134 L636 139 L630 144" stroke="#087E8B" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="640" y="97" width="184" height="83" rx="10" fill="white" stroke="#B9CCD5" stroke-width="1.5"/><text x="732" y="126" font-size="17" fill="#087E8B" text-anchor="middle" font-weight="bold">Regulation</text><text x="732" y="150" font-size="12" fill="#52677A" text-anchor="middle">Nominal 10 V DC</text><path d="M824 139 H840 M834 134 L840 139 L834 144" stroke="#087E8B" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="844" y="97" width="184" height="83" rx="10" fill="white" stroke="#B9CCD5" stroke-width="1.5"/><text x="936" y="126" font-size="17" fill="#087E8B" text-anchor="middle" font-weight="bold">Amplification</text><text x="936" y="150" font-size="12" fill="#52677A" text-anchor="middle">Common-emitter BJT</text>
+<path d="M732 180 V210 H704 M936 180 V210 H964" stroke="#087E8B" stroke-width="2" fill="none"/>
+<text x="698" y="215" font-size="13" fill="#087E8B" text-anchor="end">DC load</text><text x="970" y="215" font-size="13" fill="#087E8B">AC output</text>
+<text x="28" y="247" font-size="13" fill="#52677A">DC load and AC output are separate nodes.</text>
+</g></svg>

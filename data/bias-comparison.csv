@@ -1,0 +1,10 @@
+parameter,unit,reported,reconstructed
+VB,V,2.33,2.322238
+VE,V,1.63,1.622238
+VC,V,6.41,6.454711
+IE,mA,1.63,1.622238
+beta,-,150,150
+re,ohm,15.34,15.410805
+Av,V/V,-143.4,-142.756978
+Zin,kohm,1.75,1.781332
+Zout,kohm,2.2,2.2

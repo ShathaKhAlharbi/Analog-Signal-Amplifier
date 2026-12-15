@@ -1,0 +1,19 @@
+* Proposed nominal shunt regulator; generic models; not original circuit
+VAC a b SIN(0 16.97056 50)
+D1 a raw DRECT
+D2 b raw DRECT
+D3 0 a DRECT
+D4 0 b DRECT
+RREF b 0 100Meg
+CF raw 0 2200u
+RS raw rail 120
+DZ 0 rail DZ10
+RL rail 0 470
+IAMP rail 0 DC 1.85m
+.model DRECT D(IS=10n N=1.8 RS=0.1 BV=1000 IBV=10u)
+.model DZ10 D(IS=1n N=1.5 RS=1 BV=10 IBV=5m)
+.tran 20u 500m
+.meas tran VAVG AVG v(rail) FROM=400m TO=500m
+.meas tran VMIN MIN v(rail) FROM=400m TO=500m
+.meas tran VMAX MAX v(rail) FROM=400m TO=500m
+.end

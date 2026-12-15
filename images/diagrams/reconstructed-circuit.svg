@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="565" viewBox="0 0 1180 565">
+<rect width="1180" height="565" rx="16" fill="#F8FAFC"/>
+<g font-family="Arial, sans-serif">
+<text x="28" y="38" font-size="26" fill="#183449" text-anchor="start" font-weight="bold">Reconstructed circuit</text>
+<text x="28" y="62" font-size="14" fill="#52677A" text-anchor="start" font-weight="normal">Proposed component values · analytical design, not original wiring</text>
+<rect x="24" y="82" width="546" height="455" rx="10" fill="white" stroke="#B9CCD5" stroke-width="1.5"/>
+<rect x="586" y="82" width="570" height="455" rx="10" fill="white" stroke="#B9CCD5" stroke-width="1.5"/>
+<text x="43" y="111" font-size="18" fill="#087E8B" text-anchor="start" font-weight="bold">01  Rectification &amp; regulation</text>
+<text x="605" y="111" font-size="18" fill="#087E8B" text-anchor="start" font-weight="bold">02  Common-emitter amplifier</text>
+<circle cx="72" cy="268" r="24" fill="white" stroke="#183449" stroke-width="2"/>
+<path d="M57 268 Q64 254 72 268 T87 268" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72" y="337" font-size="12" fill="#183449" text-anchor="middle" font-weight="normal">12 V RMS</text>
+<text x="72" y="353" font-size="11" fill="#52677A" text-anchor="middle" font-weight="normal">isolated AC</text>
+<rect x="131" y="218" width="103" height="100" rx="10" fill="white" stroke="#B9CCD5" stroke-width="1.5"/>
+<text x="182" y="239" font-size="13" fill="#087E8B" text-anchor="middle" font-weight="bold">D1–D4</text>
+<text x="182" y="258" font-size="13" fill="#183449" text-anchor="middle" font-weight="normal">Bridge</text>
+<text x="182" y="275" font-size="11" fill="#52677A" text-anchor="middle" font-weight="normal">1N4007</text>
+<text x="139" y="248" font-size="13" fill="#183449" text-anchor="start" font-weight="normal">~</text>
+<text x="139" y="298" font-size="13" fill="#183449" text-anchor="start" font-weight="normal">~</text>
+<text x="221" y="248" font-size="13" fill="#183449" text-anchor="start" font-weight="normal">+</text>
+<text x="221" y="298" font-size="13" fill="#183449" text-anchor="start" font-weight="normal">−</text>
+<path d="M72 244 V230 H112 V244 H131 M72 292 V308 H112 V294 H131 M234 244 H269 V169 H295 M234 294 H244 V448 H530" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M269 244 V341.0 M257 341.0 H281 M257 351.0 H281 M269 351.0 V448" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="253" y="336.0" font-size="12" fill="#183449" text-anchor="end" font-weight="normal">CF 2200µF</text>
+<path d="M295 169 L307 169 L317.125 162 L327.25 176 L337.375 162 L347.5 176 L357.625 162 L367.75 176 L377.875 162 L388.0 169 L400 169" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="347.5" y="154" font-size="12" fill="#183449" text-anchor="middle" font-weight="normal">RS 120Ω</text>
+<path d="M400 169 H530" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="269" cy="244" r="3.6" fill="#183449"/>
+<circle cx="269" cy="448" r="3.6" fill="#183449"/>
+<circle cx="430" cy="169" r="3.6" fill="#183449"/>
+<circle cx="430" cy="448" r="3.6" fill="#183449"/>
+<circle cx="530" cy="169" r="3.6" fill="#183449"/>
+<path d="M430 169 V276 M430 306 V448 M419 276 H441 M419 276 v-5 M441 276 v5 M420 300 L440 300 L430 280 Z M430 300 V306" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="414" y="325" font-size="12" fill="#183449" text-anchor="end" font-weight="normal">DZ 10 V</text>
+<path d="M530 169 L530 181 L523 212.875 L537 244.75 L523 276.625 L537 308.5 L523 340.375 L537 372.25 L523 404.125 L530 436.0 L530 448" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="517" y="312.5" font-size="12" fill="#183449" text-anchor="end" font-weight="normal">RL,DC</text>
+<text x="515" y="333" font-size="12" fill="#183449" text-anchor="end" font-weight="normal">470Ω</text>
+<path d="M430 448 v8 m-12 0 h24 m-20 5 h16 m-12 5 h8" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="530" y="149" font-size="13" fill="#087E8B" text-anchor="end" font-weight="bold">10 V rail</text>
+<text x="43" y="513" font-size="11" fill="#52677A" text-anchor="start" font-weight="normal">Bridge shown as a four-diode module; see references for internals.</text>
+<path d="M760 161 H1075 M760 458 H1085" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="770" y="148" font-size="13" fill="#087E8B" text-anchor="start" font-weight="bold">10 V rail</text>
+<path d="M760 161 L760 173 L753 185.625 L767 198.25 L753 210.875 L767 223.5 L753 236.125 L767 248.75 L753 261.375 L760 274.0 L760 286" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="747" y="227.5" font-size="12" fill="#183449" text-anchor="end" font-weight="normal">R1 31.6kΩ</text>
+<path d="M760 286 L760 298 L753 316.5 L767 335.0 L753 353.5 L767 372.0 L753 390.5 L767 409.0 L753 427.5 L760 446.0 L760 458" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="747" y="376.0" font-size="12" fill="#183449" text-anchor="end" font-weight="normal">R2 10kΩ</text>
+<circle cx="760" cy="286" r="3.6" fill="#183449"/>
+<circle cx="760" cy="161" r="3.6" fill="#183449"/>
+<circle cx="760" cy="458" r="3.6" fill="#183449"/>
+<path d="M607 286 H635" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M635 286 H672.5 M672.5 274 V298 M682.5 274 V298 M682.5 286 H720" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="677.5" y="267" font-size="12" fill="#183449" text-anchor="middle" font-weight="normal">CIN 15µF</text>
+<path d="M720 286 H835" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="607" y="265" font-size="12" fill="#087E8B" text-anchor="start" font-weight="normal">VIN</text>
+<circle cx="866" cy="286" r="39" fill="white" stroke="#B9CCD5" stroke-width="1.5"/>
+<path d="M835 286 H848 M848 265 V307 M848 275 L881 250 V236 M848 297 L881 322 V338" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M869 305 L881 322 L861 315" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="907" y="284" font-size="13" fill="#087E8B" text-anchor="start" font-weight="bold">Q1</text>
+<text x="907" y="300" font-size="12" fill="#52677A" text-anchor="start" font-weight="normal">NPN</text>
+<path d="M881 161 L881 173 L874 179.375 L888 185.75 L874 192.125 L888 198.5 L874 204.875 L888 211.25 L874 217.625 L881 224.0 L881 236" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="894" y="202.5" font-size="12" fill="#183449" text-anchor="start" font-weight="normal">RC 2.2kΩ</text>
+<circle cx="881" cy="161" r="3.6" fill="#183449"/>
+<circle cx="881" cy="236" r="3.6" fill="#183449"/>
+<path d="M881 236 H968" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M968 236 H1000.5 M1000.5 224 V248 M1010.5 224 V248 M1010.5 236 H1043" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1005.5" y="217" font-size="12" fill="#183449" text-anchor="middle" font-weight="normal">COUT 15µF</text>
+<path d="M1043 236 H1100 V260" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1100 260 L1100 272 L1093 293.75 L1107 315.5 L1093 337.25 L1107 359.0 L1093 380.75 L1107 402.5 L1093 424.25 L1100 446.0 L1100 458" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1087" y="363.0" font-size="12" fill="#183449" text-anchor="end" font-weight="normal">RL,AC</text>
+<text x="1100" y="217" font-size="13" fill="#087E8B" text-anchor="end" font-weight="bold">VOUT</text>
+<path d="M1085 458 H1100" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M881 338 L881 350 L874 362.0 L888 374.0 L874 386.0 L888 398.0 L874 410.0 L888 422.0 L874 434.0 L881 446.0 L881 458" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="868" y="402.0" font-size="12" fill="#183449" text-anchor="end" font-weight="normal">RE 1kΩ</text>
+<path d="M881 338 H980" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M980 338 V393.0 M968 393.0 H992 M968 403.0 H992 M980 403.0 V458" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="996" y="388.0" font-size="12" fill="#183449" text-anchor="start" font-weight="normal">CE 100µF</text>
+<circle cx="881" cy="338" r="3.6" fill="#183449"/>
+<circle cx="881" cy="458" r="3.6" fill="#183449"/>
+<circle cx="980" cy="458" r="3.6" fill="#183449"/>
+<path d="M881 458 v8 m-12 0 h24 m-20 5 h16 m-12 5 h8" stroke="#183449" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="605" y="513" font-size="11" fill="#52677A" text-anchor="start" font-weight="normal">Coupled AC output · bias and supply loads are separate.</text>
+</g></svg>
