@@ -2,7 +2,7 @@
 
 ![COE 213](https://img.shields.io/badge/COE%20213-Electronics-264653) ![Hardware](https://img.shields.io/badge/Hardware-Breadboard-2A9D8F) ![Analysis](https://img.shields.io/badge/Analysis-Python%20%7C%20SPICE-457B9D)
 
-**Qassim University · COE 213 Final Course Project · Team project**
+**· COE 213 Final Course Project · Team project**
 
 Design and analysis of a regulated DC supply and a voltage-divider-biased common-emitter amplifier. This repository preserves the surviving course-project results and breadboard photograph, and extends them with a reproducible, retrospective circuit reconstruction and load-regulation study.
 
