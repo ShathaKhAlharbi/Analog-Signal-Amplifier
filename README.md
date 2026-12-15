@@ -6,14 +6,13 @@
 
 Design and analysis of a regulated DC supply and a voltage-divider-biased common-emitter amplifier. This repository preserves the surviving course-project results and breadboard photograph, and extends them with a reproducible, retrospective circuit reconstruction and load-regulation study.
 
-![Original COE 213 breadboard prototype on the laboratory trainer](images/hardware/breadboard-prototype.jpg)
-*Original team prototype on the laboratory trainer.*
+![Functional architecture](images/diagrams/architecture.svg)
+
+[Hardware photograph](docs/hardware-gallery.md) · [Circuit design](docs/circuit-design.md) · [Calculations](docs/calculations.md) · [Simulation](simulation/)
 
 ## Overview
 
 The surviving assignment excerpt requests a nominal 10 V across a load resistor, calculation of the minimum load resistance, and circuit improvements. Its example pairs a rectified and regulated supply with a common-emitter amplifier. The exact final schematic was not preserved in the available material.
-
-![Functional architecture](images/diagrams/architecture.svg)
 
 The reconstructed design uses an isolated low-voltage AC source, full-wave rectification, a reservoir capacitor and a Zener shunt regulator to provide a nominal 10 V rail. The amplifier uses a bypassed emitter resistor and capacitive signal coupling. The supply load and the AC output load are distinct nodes.
 
@@ -37,6 +36,8 @@ The reconstructed design uses an isolated low-voltage AC source, full-wave recti
 
 ![Proposed circuit schematic](images/diagrams/reconstructed-circuit.svg)
 
+[Open the full vector schematic](images/diagrams/reconstructed-circuit.svg)
+
 The schematic is a **new engineering reconstruction**, not a recovered original schematic. The amplifier values were selected to approximate the archived bias and gain. The supply values are a new, low-voltage design example, not historical component values. See [design rationale](docs/circuit-design.md) and [component inventory](hardware/bom.csv).
 
 ### Amplifier analysis
@@ -54,6 +55,10 @@ A proposed 12 V RMS isolated secondary, 2,200 µF filter, 120 Ω series resistor
 ![Calculated regulator load sweep](images/results/regulator-loading.svg)
 
 *Nominal analytical approximation; not a measured or SPICE-generated trace.*
+
+## Physical prototype
+
+The [original breadboard photograph](docs/hardware-gallery.md) documents the laboratory implementation, including the discrete components and trainer. The photograph is kept separate from the reconstructed schematic so that the two are not mistaken for the same verified circuit.
 
 ## Reproduce the analysis
 
